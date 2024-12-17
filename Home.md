@@ -1,0 +1,1 @@
+Welcome to the Explorers-Icebox wiki! This is kinda where I lay a lot of the "How tos" and whatnot. (Also a place for me to organize my shit xD)
